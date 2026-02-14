@@ -26,4 +26,5 @@ image:
     repository: ghcr.io/documentdb/documentdb-kubernetes-operator/wal-replica
     pullPolicy: Always
 cloudnative-pg:
+  enabled: true
   namespaceOverride: cnpg-system
